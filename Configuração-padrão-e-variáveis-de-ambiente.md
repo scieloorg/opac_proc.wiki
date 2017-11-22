@@ -1,5 +1,9 @@
 # Variáveis de ambiente
 
+## Error:
+
+- `OPAC_PROC_RAISE_ERROR`: Variável que defini se deve mostrar o erro ou somente adicionar no log;
+
 ## Logs:
 
 - `OPAC_PROC_LOG_LEVEL`: Log level da applicação. Default: `INFO`;
